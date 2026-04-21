@@ -96,8 +96,8 @@ Response:
 "success": true,
 "data": {
 "id": 1,
-"name": "Caroline",
-"email": "caroline@email.com"
+"name": "Usuario Teste",
+"email": "teste@email.com"
 },
 "message": "Usuário autenticado com sucesso"
 }
